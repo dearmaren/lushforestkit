@@ -53,9 +53,22 @@ void sum_odds() {
     (void)acc;
 }
 
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
 extern "C" int golden_maple();
-extern "C" void verdant_thorn();
-extern "C" void swift_lantern();
+extern "C" void mellow_maple();
+extern "C" void prime_compass();
 
 int main() {
     fibonacci_sum();
@@ -64,7 +77,9 @@ int main() {
     count_multiples();
     triangular_number();
     sum_odds();
-    verdant_thorn();
-    swift_lantern();
+    sum_evens();
+    count_down();
+    mellow_maple();
+    prime_compass();
     return golden_maple();
 }
